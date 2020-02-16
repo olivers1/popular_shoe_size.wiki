@@ -15,3 +15,5 @@
   9.3. git push -u origin master
 10. DONE
 
+Links:
+https://gist.github.com/blackfalcon/8428401 - explains the pull request

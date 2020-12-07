@@ -14,7 +14,7 @@
   9.1. git remote add origin <http-link to the GitHub repository>
   9.2. git remote -v (to check that connection has been established)
   9.3. git push -u origin master
-10. DONE
+10. Done
 
 Links:
 https://gist.github.com/blackfalcon/8428401 - explains the pull request

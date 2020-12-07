@@ -5,7 +5,7 @@
 3. check that .gitignore file is correctly named (without .txt), try one of the two following alternatives
    3.1  edit file name; type: 'git mv _old_filename_ _new_filename_' ('.gitignore' as _new_filename_) OR
    3.2  create a new; type: '> _new_filename_' ('.gitignore' as _new_filename_)
-4. to add any file to .gitignore-file and thus remove file from being tracked; type: 'echo text_to_append >> .gitignore'  
+4. to add any file to .gitignore-file and thus remove file from being tracked; type: 'echo _text_to_append_ >> .gitignore'  
 5. type: git status to see that this file has been excluded from being tracked
 6. when only the files you want to be tracked is tracked add all files for the commit by typing: git add . 
 7. git commit -m "commit message"

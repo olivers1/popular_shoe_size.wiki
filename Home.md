@@ -10,8 +10,8 @@
 6. when only the files you want to be tracked is tracked add all files for the commit by typing: git add . 
 7. git commit -m "commit message"
 8. go to GitHub and create a new repository. important, do not create any README-file!
-9. following command will be displayed in the repository:
-  9.1. git remote add origin <http-link to the GitHub repository>
+9. the following commands will be displayed in the repository, perform the commands in below order:
+  9.1. git remote add origin _http_link_to_the_github_repository_
   9.2. git remote -v (to check that connection has been established)
   9.3. git push -u origin master
 10. Done
